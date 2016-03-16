@@ -5,6 +5,9 @@
 * XML (default) example: https://ws.parlament.ch/odata.svc/Party
 * JSON example: https://ws.parlament.ch/odata.svc/Party?$format=json
 
+## Data Description
+* [$metadata](https://ws.parlament.ch/odata.svc/$metadata)
+
 ## Filters
 Parameter `$filter=<expression>` can be used to pass the service a filter expression.
 ### Filter Syntax
