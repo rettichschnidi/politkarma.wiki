@@ -6,7 +6,7 @@
 * JSON example: https://ws.parlament.ch/odata.svc/Party?$format=json
 
 ## Data Description
-* [$metadata](https://ws.parlament.ch/odata.svc/$metadata)
+* [DataModel](https://ws.parlament.ch/odata.svc/$metadata)
 
 ## Filters
 Parameter `$filter=<expression>` can be used to pass the service a filter expression.
